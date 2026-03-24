@@ -31,6 +31,7 @@ export default defineConfig(async ({ command, mode }) => {
         name: "remote",
         exposes: {
           "./remote-app": "./src/App.vue",
+          "./test": "./src/test.ts"
         },
         remotes: {},
       }),
