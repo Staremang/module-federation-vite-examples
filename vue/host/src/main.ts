@@ -11,5 +11,7 @@ const app = createApp(App);
 app.use(createPinia());
 app.mount("#app");
 
+type TTest = { default: string, test: string };
 // @ts-ignore
-console.log(await import("remote/test"));
+const test = await import("remote/test") as TTest;
+console.log('test', test);
