@@ -9,6 +9,8 @@ onMounted(async () => {
   formattedPrice.value = formatPrice(1234.56, "EUR");
 });
 
+// Dynamic import of a remote Vue component via defineAsyncComponent – this is
+// the call that throws `Error: [object Promise]`
 const RemoteMFE = defineAsyncComponent(
   // @ts-ignore
   () => import("remote/remote-app")
